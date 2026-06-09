@@ -25,7 +25,7 @@ export default function LockScreen({ onUnlock, isNewVault }) {
         <Typography variant="h5" fontWeight={700} gutterBottom>
           SecureIt Vault
         </Typography>
-        <Typography variant="body2" color="text.secondary" mb={3}>
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
           {isNewVault ? 'Create a master password to secure your vault' : 'Enter your master password to unlock'}
         </Typography>
         <form onSubmit={handleSubmit}>
